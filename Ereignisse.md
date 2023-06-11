@@ -1,6 +1,6 @@
 *Quelle: https://de.wikipedia.org/wiki/Scrum*
 
-# SprintPlanning
+# Sprint Planning
 Festlegung des Sprint-Ziels, Definition der Anforderungen im Sprint Backlog
 
 # Review
