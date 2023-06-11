@@ -4,3 +4,9 @@
 	- Maps-Importfunktion
 - User Account Management
 - Spielcache
+
+# Rollen
+
+## Dungeon Master
+
+## Player
