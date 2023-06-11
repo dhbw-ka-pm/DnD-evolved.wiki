@@ -1,1 +1,7 @@
-> 
+# Backend
+
+# Frontend
+
+# Schnittstelle
+
+# Database
