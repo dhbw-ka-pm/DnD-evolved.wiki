@@ -1,4 +1,4 @@
-## Product Ownerroduct Owner
+## Product Owner
 Nick Möhrmann
 
 ## Scrum Master
