@@ -1,0 +1,44 @@
+# 2023-05-22
+- #SprintPlanning für Sprint 1
+	- Festlegung der Rollen im [[Projektteam]]
+	- Formulierung erster Anforderungen an das Produkt
+	- Erstellung von ersten Aufgaben in #Jira und Zuweisung
+
+# 2023-05-29
+- #Review von Sprint 1
+	- [[Frontend]] entschied sich für #Vaadin 
+	- Mockup für Oberfläche von Nick Möhrmann erstellt
+	- Nils Bohland  schlug #SwaggerHub für Schnittstelle vor
+	- Jan Deger hatte keine Aufgabe
+- #SprintPlanning für Sprint 2
+	- Formulierung konkreter Anforderungen für [[Backend]] und [[Frontend]] auf dem #Miroboard 
+	- Zuweisung neuer Aufgaben in #Jira 
+	- Datenarchitektur von [[Backend]] und [[Frontend]] bis zum nächsten #Review 
+	
+# 2023-06-05
+- #Review für Sprint 2 (35 min)
+	- [[Frontend]] (10 min) -> Jakob Fassunge, Margot Geisbauer  
+		- Architektur, bereitgestellte Daten (5 min)
+			- Bereitstellung der Mapbilder als #SVG
+			- Benötigte Daten: User, CRUD Operationen für Events
+			- Architektur auf dem #Miroboard 
+			- in #Angular 
+			- #XSLT 
+		- sonstige bearbeitete Aufgaben (5 min)
+			- Erstellung von zusätzlichen Mockups
+	- [[Backend]] (10 min) -> Nick Möhrmann , Nils Bohland 
+		- Architektur, bereitgestellte Daten (5 min)
+			- Bilder in #Base64 Format abspeichern
+			- konnte noch nicht genau festgelegt werden, da von [[Frontend]] abhängig
+			- #XSD für die Datenpersestierung
+		- sonstige bearbeitete Aufgaben (5 min)
+	- [[Schnittstelle]] 
+		- SwaggerHub Schnittstelle wird bis zum nächsten Mal von Nils Bohland bereitgestellt
+	- Workflow (5 min) -> Tanina Blucha 
+		- Was funktioniert gut? (2,5 min)
+		- Was funktioniert nicht bzw. muss klar gestellt werden? (2,5 min)
+	- 5 min Puffer
+- #SprintPlanning für Sprint 3 (25 min)
+	- Welche Technologien müssen berücksichtigt werden? (5 min) -> Tanina Blucha 
+	- Formulierung neuer Aufgaben (15 min) -> alle
+	- 5 min Puffer
