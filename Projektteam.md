@@ -6,8 +6,6 @@ Tanina Blucha
 
 ## Back End
 Nils Bohland
-
-Jan Deger
  
 Nick Möhrmann
 
@@ -15,3 +13,5 @@ Nick Möhrmann
 Jakob Fassunge
  
 Margot Geisbauer
+
+Jan Deger
