@@ -42,3 +42,16 @@
 	- Welche Technologien müssen berücksichtigt werden? (5 min) -> Tanina Blucha 
 	- Formulierung neuer Aufgaben (15 min) -> alle
 	- 5 min Puffer
+
+# 2023-06-12
+
+# 2023-06-21
+- #Review von Sprint 4 (30min)
+	- [[Frontend]]: Mockup Ersellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge)(10min)
+	- [[Backend]]: Bugfixing, Einlesen und Ausgeben von XML-Dateien (Nick Möhring & Nils Bohland)(10min)
+	- Workflow: Projektworkflow angepasst, Verknüpfung mit GitHub (Tanina Blucha), Storypoints (Nils Bohland)(5min)
+        - 5min Puffer
+- #SprintPlanning für Sprint 5 (30min)
+	- Tasks durchgehen und ggf. Status korrigieren (10min)
+	- neue Tasks formulieren (15min)
+	- 5 min Puffer
