@@ -5,13 +5,10 @@ Nick Möhrmann
 Tanina Blucha
 
 ## Back End
-Nils Bohland
- 
+Nils Bohland <br>
 Nick Möhrmann
 
 ## Front End
-Jakob Fassunge
- 
-Margot Geisbauer
-
+Jakob Fassunge <br>
+Margot Geisbauer <br>
 Jan Deger
