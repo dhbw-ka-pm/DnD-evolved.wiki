@@ -48,20 +48,20 @@
 # 2023-06-21
 - #Review von Sprint 4 (30min)
 	- [[Frontend]]: Mockup Erstellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge)(10min)
-                       -> Mockups sind in Arbeit, Logo wird heute fertig, Login-Page ist schon fertig 
-                       -> Einarbeitung in XSLT und SVG fertig, Umsetzung nahezu fertig, baut sich anhand der API Struktur ein XML
-                       -> Dummy zum Testen der Verbindung zum Backend geplant (Subtask von Interaktive Mapkomponente)
+                       -> Mockups sind in Arbeit, Logo wird heute fertig, Login-Page ist schon fertig <br>
+                       -> Einarbeitung in XSLT und SVG fertig, Umsetzung nahezu fertig, baut sich anhand der API Struktur ein XML <br>
+                       -> Dummy zum Testen der Verbindung zum Backend geplant (Subtask von Interaktive Mapkomponente) <br>
 	- [[Backend]]: Bugfixing, Einlesen und Ausgeben von XML-Dateien (Nick Möhrmann & Nils Bohland)(10min)
-                       -> Endpunkte fast finalisiert
-                       -> Persistenz anhand von XML Dateien
-                       -> Funktionen der Endpoints angepasst
-                       -> Datenstrukturen sind hinterlegt
+                       -> Endpunkte fast finalisiert <br>
+                       -> Persistenz anhand von XML Dateien <br>
+                       -> Funktionen der Endpoints angepasst <br>
+                       -> Datenstrukturen sind hinterlegt <br>
 	- [[Workflow]]: Projektworkflow angepasst, Verknüpfung mit GitHub (Tanina Blucha), Storypoints (Nils Bohland) (5min)
         - 5min Puffer
 - #SprintPlanning für Sprint 5 (30min)
 	- Tasks durchgehen und ggf. Status korrigieren (10min)
 	- neue Tasks formulieren (15min)
-                       -> wenn keine Map, aber nen Event vorhanden ist, wird 500 statt 404 zurück gegeben
-                       -> Tasks aus dem Backlog in neuen Sprint nehmen: 23, 31, 32
-                       -> Loginpage erstellen Sub-Task verschieben, XML Validator als normalen Task ins Backlog (Tanina Blucha)
+                       -> wenn keine Map, aber nen Event vorhanden ist, wird 500 statt 404 zurück gegeben <br>
+                       -> Tasks aus dem Backlog in neuen Sprint nehmen: 23, 31, 32 <br>
+                       -> Loginpage erstellen Sub-Task verschieben, XML Validator als normalen Task ins Backlog (Tanina Blucha) <br>
 	- 5 min Puffer
