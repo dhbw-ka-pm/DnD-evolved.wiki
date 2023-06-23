@@ -47,11 +47,11 @@
 
 # 2023-06-21
 - #Review von Sprint 4 (30min)
-	- [[Frontend]]: Mockup Erstellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge)(10min)
+	- [[Frontend]]: Mockup Erstellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge)(10min) <br>
                        -> Mockups sind in Arbeit, Logo wird heute fertig, Login-Page ist schon fertig <br>
                        -> Einarbeitung in XSLT und SVG fertig, Umsetzung nahezu fertig, baut sich anhand der API Struktur ein XML <br>
                        -> Dummy zum Testen der Verbindung zum Backend geplant (Subtask von Interaktive Mapkomponente) <br>
-	- [[Backend]]: Bugfixing, Einlesen und Ausgeben von XML-Dateien (Nick Möhrmann & Nils Bohland)(10min)
+	- [[Backend]]: Bugfixing, Einlesen und Ausgeben von XML-Dateien (Nick Möhrmann & Nils Bohland)(10min) <br>
                        -> Endpunkte fast finalisiert <br>
                        -> Persistenz anhand von XML Dateien <br>
                        -> Funktionen der Endpoints angepasst <br>
@@ -60,7 +60,7 @@
         - 5min Puffer
 - #SprintPlanning für Sprint 5 (30min)
 	- Tasks durchgehen und ggf. Status korrigieren (10min)
-	- neue Tasks formulieren (15min)
+	- neue Tasks formulieren (15min) <br>
                        -> wenn keine Map, aber nen Event vorhanden ist, wird 500 statt 404 zurück gegeben <br>
                        -> Tasks aus dem Backlog in neuen Sprint nehmen: 23, 31, 32 <br>
                        -> Loginpage erstellen Sub-Task verschieben, XML Validator als normalen Task ins Backlog (Tanina Blucha) <br>
