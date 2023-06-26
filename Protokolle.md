@@ -69,7 +69,12 @@
 # 2023-06-26
 - #Review von Sprint 5 (30min)
 	- [[Frontend]]: Mockup Erstellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge), Erstellung der Login-Page (Jan Deger)(10min) <br>
+                        -> Mockups und Logo ist fertig
+                        -> XSLT Komponente ist fertig und wiederverwendbar, als nächstes Frontend-Design implementieren
+                        -> Grundstruktur für die Login-Page steht, als nächstes Bugfixing
 	- [[Backend]]: Bugfixing, Events & Maps (Nick Möhrmann & Nils Bohland)(10min) <br>
+                       -> API/Datensystem refactored
+                       -> POST Endpoints wurden zu PUT Endpoints
 	- [[Workflow]]: Backlog strukturiert, Verknüpfung mit GitHub (Tanina Blucha) (5min)
         - 5min Puffer
 - #SprintPlanning für Sprint 5 (30min)
