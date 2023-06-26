@@ -65,3 +65,14 @@
                        -> Tasks aus dem Backlog in neuen Sprint nehmen: 23, 31, 32 <br>
                        -> Loginpage erstellen Sub-Task verschieben, XML Validator als normalen Task ins Backlog (Tanina Blucha) <br>
 	- 5 min Puffer
+
+# 2023-06-26
+- #Review von Sprint 5 (30min)
+	- [[Frontend]]: Mockup Erstellung (Margot Geisbauer), Umsetzung in Angular (Jakob Fassunge), Erstellung der Login-Page (Jan Deger)(10min) <br>
+	- [[Backend]]: Bugfixing, Events & Maps (Nick Möhrmann & Nils Bohland)(10min) <br>
+	- [[Workflow]]: Backlog strukturiert, Verknüpfung mit GitHub (Tanina Blucha) (5min)
+        - 5min Puffer
+- #SprintPlanning für Sprint 5 (30min)
+	- Tasks durchgehen und ggf. Status korrigieren (10min)
+	- neue Tasks formulieren (15min) <br>
+	- 5 min Puffer
