@@ -90,7 +90,7 @@
                         -> <br>
 	- [[Workflow]]: Verknüpfung mit GitHub (Tanina Blucha) (1min) <br>
                         -> Error bei "Create new Branch" Button in Jira, wäre Fall für Jira Support <br>
-                        -> Überhaupt notwendig? Weitere Ideen? <br>
+                        -> Überhaupt notwendig? Weitere Ideen?
         - 5min Puffer
 - #SprintPlanning für Sprint 7 (40min)
 	- Tasks durchgehen und ggf. Status korrigieren (20min)
