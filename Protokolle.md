@@ -81,3 +81,18 @@
 	- Tasks durchgehen und ggf. Status korrigieren (10min)
 	- neue Tasks formulieren (15min) <br>
 	- 5 min Puffer
+
+# 2023-07-05
+- #Review von Sprint 6 (20min)
+	- [[Frontend]]: Interaktive Mapkomponente, XSLT (Jakob Fassunge), Erstellung der Login-Page (Jan Deger)(6min) <br>
+                        ->
+	- [[Backend]]: Imagefiles, Events & Maps, XSLT Einstieg (Nick Möhrmann & Nils Bohland)(8min) <br>
+                        ->
+	- [[Workflow]]: Verknüpfung mit GitHub (Tanina Blucha) (1min)
+                        -> Error bei "Create new Branch" Button in Jira, wäre Fall für Jira Support
+                        -> Überhaupt notwendig? Weitere Ideen?
+        - 5min Puffer
+- #SprintPlanning für Sprint 7 (40min)
+	- Tasks durchgehen und ggf. Status korrigieren (20min)
+	- neue Tasks formulieren (15min) <br>
+	- 5 min Puffer
