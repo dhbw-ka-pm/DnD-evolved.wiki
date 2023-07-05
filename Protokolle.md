@@ -94,5 +94,5 @@
         - 5min Puffer
 - #SprintPlanning für Sprint 7 (40min)
 	- Tasks durchgehen und ggf. Status korrigieren (20min)
-	- neue Tasks formulieren (15min) <br>
+	- neue Tasks formulieren (15min)
 	- 5 min Puffer
