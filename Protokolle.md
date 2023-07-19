@@ -96,3 +96,5 @@
 	- Tasks durchgehen und ggf. Status korrigieren (20min)
 	- neue Tasks formulieren (15min)
 	- 5 min Puffer
+
+![grafik](https://github.com/dhbw-ka-pm/DnD-evolved/assets/75337582/8eff9223-11a1-4007-ba8d-486b8feb045d)
